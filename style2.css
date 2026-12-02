@@ -1,0 +1,232 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+  color: #f7f4ff;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.home-page {
+  background:
+    radial-gradient(ellipse at 12% 18%, rgba(255, 193, 94, 0.2), transparent 28%),
+    radial-gradient(ellipse at 88% 82%, rgba(91, 77, 255, 0.35), transparent 32%),
+    #11102b;
+}
+
+.win-page {
+  color: #fff9ef;
+  background:
+    radial-gradient(ellipse at 15% 80%, rgba(255, 148, 92, 0.2), transparent 30%),
+    radial-gradient(ellipse at 85% 18%, rgba(255, 211, 109, 0.22), transparent 28%),
+    #21132f;
+}
+
+.page {
+  position: relative;
+  width: min(100%, 680px);
+  padding: clamp(36px, 8vw, 76px);
+  overflow: hidden;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 28px;
+  background: linear-gradient(145deg, rgba(43, 38, 88, 0.94), rgba(25, 23, 57, 0.96));
+  box-shadow: 0 28px 90px rgba(0, 0, 0, 0.42);
+}
+
+.win-page .page {
+  border-color: rgba(255, 255, 255, 0.18);
+  background: linear-gradient(145deg, rgba(76, 39, 73, 0.96), rgba(39, 25, 62, 0.97));
+}
+
+.page::before,
+.page::after {
+  position: absolute;
+  z-index: 0;
+  width: 180px;
+  height: 180px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.page::before {
+  top: -112px;
+  right: -58px;
+  box-shadow: 0 0 0 22px rgba(255, 255, 255, 0.025), 0 0 0 44px rgba(255, 255, 255, 0.02);
+}
+
+.page::after {
+  bottom: -130px;
+  left: -72px;
+  width: 220px;
+  height: 220px;
+}
+
+.win-page .page::before {
+  top: -120px;
+  right: auto;
+  left: -65px;
+  border-color: rgba(255, 220, 157, 0.14);
+}
+
+.win-page .page::after {
+  right: -70px;
+  bottom: -126px;
+  left: auto;
+  border-color: rgba(255, 220, 157, 0.14);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  margin: 0 0 18px;
+  color: #ffca75;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.win-page .eyebrow {
+  margin-bottom: 16px;
+  color: #ffd580;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.8rem, 9vw, 5.2rem);
+  line-height: 0.98;
+  letter-spacing: -0.06em;
+}
+
+.home-page h1 span {
+  display: block;
+  color: #b9adff;
+}
+
+.win-page h1 {
+  font-size: clamp(3rem, 10vw, 5.5rem);
+}
+
+.intro,
+.message {
+  max-width: 420px;
+  margin: 24px auto 32px;
+  color: #d0cde2;
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+.win-page .message {
+  max-width: 440px;
+  margin-bottom: 34px;
+  color: #e6d7e2;
+}
+
+.card {
+  margin: 0 auto 30px;
+  padding: 18px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #e6e2f4;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.win-page .card {
+  border-color: rgba(255, 255, 255, 0.13);
+  color: #fff0d1;
+}
+
+.card-header {
+  margin-bottom: 4px;
+  color: #fff;
+  font-weight: 700;
+}
+
+.play-link {
+  display: inline-flex;
+  min-height: 56px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 30px;
+  border-radius: 999px;
+  background: linear-gradient(100deg, #ffc86f, #ff9e73);
+  box-shadow: 0 10px 28px rgba(255, 167, 105, 0.24);
+  color: #241837;
+  font-size: 1rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.win-page .play-link {
+  padding: 0 28px;
+  border: 1px solid rgba(255, 231, 183, 0.32);
+  background: linear-gradient(100deg, #ffd276, #ffad82);
+  color: #321d36;
+}
+
+.play-link:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 32px rgba(255, 167, 105, 0.34);
+}
+
+.play-link:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+
+.trophy {
+  display: inline-grid;
+  width: 82px;
+  height: 82px;
+  place-items: center;
+  margin-bottom: 24px;
+  border: 1px solid rgba(255, 223, 157, 0.34);
+  border-radius: 25px;
+  background: rgba(255, 205, 113, 0.12);
+  font-size: 2.6rem;
+  transform: rotate(-5deg);
+}
+
+.confetti-piece {
+  position: fixed;
+  z-index: 5;
+  top: -12px;
+  left: var(--x);
+  width: 9px;
+  height: 14px;
+  border-radius: 2px;
+  background: var(--color);
+  pointer-events: none;
+  animation: confetti-fall var(--duration) ease-in var(--delay) forwards;
+}
+
+@keyframes confetti-fall {
+  to {
+    transform: translate3d(var(--drift), 110vh, 0) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .play-link {
+    transition: none;
+  }
+
+  .confetti-piece {
+    display: none;
+  }
+}

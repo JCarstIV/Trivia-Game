@@ -1,0 +1,19 @@
+Hey, it's John.
+
+Originally, the game was going to be about saving someone from a house fire (hence the original title 'Save James Trivia Game'. It's also why there's an entire image-folder, instead of images just being in the main folder.
+During me writing this, I also decided to put all the Question files in their own folder to prevent clutter.
+
+Anyway, we decided to not add the house fire and focus on the actual game instead, since we honestly forgot who 'James' was supposed to be (or I did at least).
+
+Also, there are other .txt files in the folders with some additional information, if that's important.
+
+||||
+
+As for the actually important stuff, in terms of the HTML documents, the work was divided as follows:
+
+John did all Questions (+ bonus)
+Brennan did the Home and Win page
+
+Which both of us found fair.
+
+||||
