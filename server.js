@@ -12,10 +12,6 @@ app.use(express.static("public"));
 
 const items = [];
 
-app.get("/", async (req, res) => {
-    res.redirect("./Home.html");
-});
-
 app.post("/", async (req, res) => {
     res.redirect("./Home.html");
 });
