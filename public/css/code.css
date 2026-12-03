@@ -1,0 +1,15 @@
+h1 {
+    font-style: italic;
+    color: red;
+}
+h5 {
+    font-style: italic;
+    color: red;
+}
+body {
+    background-color: black;
+}
+textbar {
+    background-color: rgb(51, 51, 51);
+    color: white;
+}
