@@ -1,0 +1,15 @@
+It's John once again.
+
+These Questions weren't too horrible to figure out, and as you may have guessed, the base for it was a previous lab.
+
+The only problem was when I wanted to change something about the page itself, I had to replace it 10 times (and the IDE kept fighting me to make the wrong answers move onto the next question instead of the fail screen).
+
+I'm aware I could have just changed the text on screen, but I only realized that when I finished question 7 and I was too stubborn to remake all of it.
+
+The progress bar was actually a last-minute addition (or more accurately last-day addition) since the bottom of the screens felt off without something there (It still kind of feels empty, but there isn't much I can do about that).
+
+Also as an added fun facts:
+1. The fail screen was made BEFORE question 1 was.
+2. Question 1 was used as the Home page until I got the file from Brennan.
+3. I had to go replace lines in all 10 questions about 12 times. It wasn't very fun.
+4. There was supposed to be a total of 20 entire questions, but we decided that was too much. I still have the file on my computer somewhere with all 20 questions and the answers to them.
