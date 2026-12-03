@@ -12,16 +12,24 @@ app.use(express.static("public"));
 
 const items = [];
 
+app.get("/", async (req, res) => {
+    res.redirect("./Home.html");
+});
+
 app.post("/", async (req, res) => {
-    return res.redirect(".Home.html");
+    res.redirect("./Home.html");
 });
 
 app.post("/win", async (req, res) => {
-    return res.redirect("./Win.html");
+    res.redirect("./Win.html");
+});
+
+app.get("/home", async (req, res) => {
+    res.redirect("./Home.html");
 });
 
 app.post("/home", async (req, res) => {
-    return res.redirect(".Home.html");
+    res.redirect("./Home.html");
 });
 
 app.get("/logout", async (req, res) => {
